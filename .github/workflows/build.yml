@@ -17,7 +17,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run package
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: profilepack-firefox
           path: web-ext-artifacts/*.zip
