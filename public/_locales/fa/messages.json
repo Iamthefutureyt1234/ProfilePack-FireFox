@@ -1,0 +1,46 @@
+{
+  "extName": {
+    "message": "ProfilePack",
+    "description": "Extension display name."
+  },
+  "extDescription": {
+    "message": "یک پرسونای آزمایشی بسازید و آن را در کل وب بازاستفاده کنید؛ پرکردن فرم مبتنی بر داده محلی برای توسعه‌دهندگان و QA.",
+    "description": "Extension description shown in about:addons and on addons.mozilla.org."
+  },
+  "extActionTitle": {
+    "message": "ProfilePack",
+    "description": "Toolbar button tooltip."
+  },
+  "extCommandOpen": {
+    "message": "باز کردن ProfilePack",
+    "description": "Description of the Alt+P keyboard shortcut."
+  },
+  "extCommandQuickFill": {
+    "message": "پر کردن سریع صفحه با پرسونای فعال",
+    "description": "Description of the Alt+Shift+F quick_fill keyboard shortcut."
+  },
+  "extSidebarTitle": {
+    "message": "ProfilePack",
+    "description": "extSidebarTitle"
+  },
+  "extCommandSidebar": {
+    "message": "باز و بسته کردن نوار کناری ProfilePack",
+    "description": "extCommandSidebar"
+  },
+  "extCommandCycle": {
+    "message": "رفتن به پرسونای بعدی",
+    "description": "extCommandCycle"
+  },
+  "extMenuFillField": {
+    "message": "پر کردن این فیلد با ProfilePack",
+    "description": "extMenuFillField"
+  },
+  "extMenuFillPage": {
+    "message": "پر کردن این صفحه با پرسونای فعال",
+    "description": "extMenuFillPage"
+  },
+  "extMenuLabel": {
+    "message": "ProfilePack",
+    "description": "extMenuLabel"
+  }
+}
