@@ -29,7 +29,7 @@ ProfilePack یک افزونه **فایرفاکس (Manifest V3)** با رویکر
 ## نصب
 
 ```bash
-git clone https://github.com/SamRonin/ProfilePack-FireFox.git
+git clone https://github.com/Iamthefutureyt1234/ProfilePack-FireFox.git
 cd ProfilePack-FireFox
 npm install
 npm run build
